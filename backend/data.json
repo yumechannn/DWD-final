@@ -1,0 +1,4887 @@
+{
+  "countries": [
+    {
+      "code": "AT",
+      "english": "Austria",
+      "chinese": "奧地利"
+    },
+    {
+      "code": "AU",
+      "english": "Australia",
+      "chinese": "澳大利亞"
+    },
+    {
+      "code": "CA",
+      "english": "Canada",
+      "chinese": "加拿大"
+    },
+    {
+      "code": "CH",
+      "english": "Switzerland",
+      "chinese": "瑞士"
+    },
+    {
+      "code": "CN",
+      "english": "China",
+      "chinese": "中國"
+    },
+    {
+      "code": "DE",
+      "english": "Germany",
+      "chinese": "德國"
+    },
+    {
+      "code": "DK",
+      "english": "Denmark",
+      "chinese": "丹麥"
+    },
+    {
+      "code": "FR",
+      "english": "France",
+      "chinese": "法國"
+    },
+    {
+      "code": "GB",
+      "english": "United Kingdom",
+      "chinese": "英國"
+    },
+    {
+      "code": "IL",
+      "english": "Israel",
+      "chinese": "以色列"
+    },
+    {
+      "code": "IN",
+      "english": "India",
+      "chinese": "印度"
+    },
+    {
+      "code": "IT",
+      "english": "Italy",
+      "chinese": "義大利"
+    },
+    {
+      "code": "JP",
+      "english": "Japan",
+      "chinese": "日本"
+    },
+    {
+      "code": "NL",
+      "english": "Netherlands",
+      "chinese": "荷蘭"
+    },
+    {
+      "code": "NO",
+      "english": "Norway",
+      "chinese": "挪威"
+    },
+    {
+      "code": "SE",
+      "english": "Sweden",
+      "chinese": "瑞典"
+    },
+    {
+      "code": "TW",
+      "english": "Taiwan",
+      "chinese": "臺灣"
+    },
+    {
+      "code": "US",
+      "english": "United States",
+      "chinese": "美國"
+    },
+    {
+      "code": "KR",
+      "english": "Korea",
+      "chinese": "南韓"
+    }
+  ],
+  "journals": [
+    {
+      "abbr": "TALG",
+      "full": "ACM Transactions on Algorithms",
+      "type": "Algorithm",
+      "tier": "A"
+    },
+    {
+      "abbr": "Algorithmica",
+      "full": "Algorithmica",
+      "type": "Algorithm",
+      "tier": "B"
+    },
+    {
+      "abbr": "IANDC",
+      "full": "Information and Computation",
+      "type": "Theory & Computation",
+      "tier": "A"
+    },
+    {
+      "abbr": "JCSS",
+      "full": "Journal of Computer and System Sciences",
+      "type": "Theory & Systems",
+      "tier": "B"
+    },
+    {
+      "abbr": "JACM",
+      "full": "Journal of the ACM",
+      "type": "General CS & Theory",
+      "tier": "A"
+    },
+    {
+      "abbr": "SICOMP",
+      "full": "SIAM Journal on Computing",
+      "type": "Algorithm & Complexity",
+      "tier": "A"
+    },
+    {
+      "abbr": "TIT",
+      "full": "IEEE Transactions on Information Theory",
+      "type": "Information Theory",
+      "tier": "A"
+    },
+    {
+      "abbr": "TOCL",
+      "full": "ACM Transactions on Computational Logic",
+      "type": "Logic",
+      "tier": "A"
+    },
+    {
+      "abbr": "TOMS",
+      "full": "ACM Transactions on Mathematical Software",
+      "type": "Mathematical Software",
+      "tier": "A"
+    },
+    {
+      "abbr": "CC",
+      "full": "Computational Complexity",
+      "type": "Complexity",
+      "tier": "B"
+    },
+    {
+      "abbr": "FAC",
+      "full": "Formal Aspects of Computing",
+      "type": "Formal Methods",
+      "tier": "B"
+    },
+    {
+      "abbr": "FMSD",
+      "full": "Formal Methods in System Design",
+      "type": "Formal Methods",
+      "tier": "B"
+    },
+    {
+      "abbr": "INFORMS",
+      "full": "INFORMS Journal on Computing",
+      "type": "Optimization",
+      "tier": "B"
+    },
+    {
+      "abbr": "JGO",
+      "full": "Journal of Global Optimization",
+      "type": "Optimization",
+      "tier": "B"
+    },
+    {
+      "abbr": "JSC",
+      "full": "Journal of Symbolic Computation",
+      "type": "Symbolic Computation",
+      "tier": "B"
+    },
+    {
+      "abbr": "MSCS",
+      "full": "Mathematical Structures in Computer Science",
+      "type": "Logic & Semantics",
+      "tier": "B"
+    },
+    {
+      "abbr": "TCS",
+      "full": "Theoretical Computer Science",
+      "type": "Theory & Computation",
+      "tier": "B"
+    },
+    {
+      "abbr": "ACTA",
+      "full": "Acta Informatica",
+      "type": "Theory & Systems",
+      "tier": "C"
+    },
+    {
+      "abbr": "APAL",
+      "full": "Annals of Pure and Applied Logic",
+      "type": "Logic",
+      "tier": "C"
+    },
+    {
+      "abbr": "DAM",
+      "full": "Discrete Applied Mathematics",
+      "type": "Discrete Math",
+      "tier": "C"
+    },
+    {
+      "abbr": "FUIN",
+      "full": "Fundamenta Informaticae",
+      "type": "Theory & Computation",
+      "tier": "C"
+    },
+    {
+      "abbr": "IPL",
+      "full": "Information Processing Letters",
+      "type": "General CS & Theory",
+      "tier": "C"
+    },
+    {
+      "abbr": "JCOMPLEXITY",
+      "full": "Journal of Complexity",
+      "type": "Complexity",
+      "tier": "C"
+    },
+    {
+      "abbr": "LOGCOM",
+      "full": "Journal of Logic and Computation",
+      "type": "Logic",
+      "tier": "C"
+    },
+    {
+      "abbr": "JSL",
+      "full": "The Journal of Symbolic Logic",
+      "type": "Logic",
+      "tier": "C"
+    },
+    {
+      "abbr": "LMCS",
+      "full": "Logical Methods in Computer Science",
+      "type": "Logic",
+      "tier": "C"
+    },
+    {
+      "abbr": "SIDMA",
+      "full": "SIAM Journal on Discrete Mathematics",
+      "type": "Discrete Math",
+      "tier": "C"
+    },
+    {
+      "abbr": "TOCS",
+      "full": "Theory of Computing Systems",
+      "type": "Theory & Systems",
+      "tier": "C"
+    }
+  ],
+  "journal_totals": [
+    {
+      "journal": "TALG",
+      "year": 2025,
+      "total": 46
+    },
+    {
+      "journal": "TALG",
+      "year": 2024,
+      "total": 38
+    },
+    {
+      "journal": "TALG",
+      "year": 2023,
+      "total": 39
+    },
+    {
+      "journal": "TALG",
+      "year": 2022,
+      "total": 41
+    },
+    {
+      "journal": "TALG",
+      "year": 2021,
+      "total": 37
+    },
+    {
+      "journal": "TALG",
+      "year": 2020,
+      "total": 54
+    },
+    {
+      "journal": "TALG",
+      "year": 2019,
+      "total": 55
+    },
+    {
+      "journal": "TALG",
+      "year": 2018,
+      "total": 56
+    },
+    {
+      "journal": "TALG",
+      "year": 2017,
+      "total": 38
+    },
+    {
+      "journal": "TALG",
+      "year": 2016,
+      "total": 74
+    },
+    {
+      "journal": "TALG",
+      "year": 2015,
+      "total": 20
+    },
+    {
+      "journal": "TALG",
+      "year": 2014,
+      "total": 40
+    },
+    {
+      "journal": "TALG",
+      "year": 2013,
+      "total": 21
+    },
+    {
+      "journal": "TALG",
+      "year": 2012,
+      "total": 57
+    },
+    {
+      "journal": "TALG",
+      "year": 2011,
+      "total": 41
+    },
+    {
+      "journal": "TALG",
+      "year": 2010,
+      "total": 62
+    },
+    {
+      "journal": "TALG",
+      "year": 2009,
+      "total": 53
+    },
+    {
+      "journal": "TALG",
+      "year": 2008,
+      "total": 66
+    },
+    {
+      "journal": "TALG",
+      "year": 2007,
+      "total": 53
+    },
+    {
+      "journal": "TALG",
+      "year": 2006,
+      "total": 37
+    },
+    {
+      "journal": "TALG",
+      "year": 2005,
+      "total": 20
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2025,
+      "total": 63
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2024,
+      "total": 82
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2023,
+      "total": 113
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2022,
+      "total": 187
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2021,
+      "total": 117
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2020,
+      "total": 160
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2019,
+      "total": 182
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2018,
+      "total": 164
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2017,
+      "total": 157
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2016,
+      "total": 146
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2015,
+      "total": 131
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2014,
+      "total": 117
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2013,
+      "total": 107
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2012,
+      "total": 136
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2011,
+      "total": 133
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2010,
+      "total": 125
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2009,
+      "total": 96
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2008,
+      "total": 79
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2007,
+      "total": 77
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2006,
+      "total": 77
+    },
+    {
+      "journal": "Algorithmica",
+      "year": 2005,
+      "total": 54
+    },
+    {
+      "journal": "IANDC",
+      "year": 2025,
+      "total": 93
+    },
+    {
+      "journal": "IANDC",
+      "year": 2024,
+      "total": 63
+    },
+    {
+      "journal": "IANDC",
+      "year": 2023,
+      "total": 87
+    },
+    {
+      "journal": "IANDC",
+      "year": 2022,
+      "total": 163
+    },
+    {
+      "journal": "IANDC",
+      "year": 2021,
+      "total": 96
+    },
+    {
+      "journal": "IANDC",
+      "year": 2020,
+      "total": 80
+    },
+    {
+      "journal": "IANDC",
+      "year": 2019,
+      "total": 54
+    },
+    {
+      "journal": "IANDC",
+      "year": 2018,
+      "total": 91
+    },
+    {
+      "journal": "IANDC",
+      "year": 2017,
+      "total": 120
+    },
+    {
+      "journal": "IANDC",
+      "year": 2016,
+      "total": 69
+    },
+    {
+      "journal": "IANDC",
+      "year": 2015,
+      "total": 82
+    },
+    {
+      "journal": "IANDC",
+      "year": 2014,
+      "total": 67
+    },
+    {
+      "journal": "IANDC",
+      "year": 2013,
+      "total": 75
+    },
+    {
+      "journal": "IANDC",
+      "year": 2012,
+      "total": 66
+    },
+    {
+      "journal": "IANDC",
+      "year": 2011,
+      "total": 85
+    },
+    {
+      "journal": "IANDC",
+      "year": 2010,
+      "total": 79
+    },
+    {
+      "journal": "IANDC",
+      "year": 2009,
+      "total": 70
+    },
+    {
+      "journal": "IANDC",
+      "year": 2008,
+      "total": 81
+    },
+    {
+      "journal": "IANDC",
+      "year": 2007,
+      "total": 68
+    },
+    {
+      "journal": "IANDC",
+      "year": 2006,
+      "total": 62
+    },
+    {
+      "journal": "IANDC",
+      "year": 2005,
+      "total": 58
+    },
+    {
+      "journal": "JCSS",
+      "year": 2025,
+      "total": 44
+    },
+    {
+      "journal": "JCSS",
+      "year": 2024,
+      "total": 37
+    },
+    {
+      "journal": "JCSS",
+      "year": 2023,
+      "total": 58
+    },
+    {
+      "journal": "JCSS",
+      "year": 2022,
+      "total": 44
+    },
+    {
+      "journal": "JCSS",
+      "year": 2021,
+      "total": 98
+    },
+    {
+      "journal": "JCSS",
+      "year": 2020,
+      "total": 55
+    },
+    {
+      "journal": "JCSS",
+      "year": 2019,
+      "total": 65
+    },
+    {
+      "journal": "JCSS",
+      "year": 2018,
+      "total": 67
+    },
+    {
+      "journal": "JCSS",
+      "year": 2017,
+      "total": 111
+    },
+    {
+      "journal": "JCSS",
+      "year": 2016,
+      "total": 77
+    },
+    {
+      "journal": "JCSS",
+      "year": 2015,
+      "total": 108
+    },
+    {
+      "journal": "JCSS",
+      "year": 2014,
+      "total": 104
+    },
+    {
+      "journal": "JCSS",
+      "year": 2013,
+      "total": 90
+    },
+    {
+      "journal": "JCSS",
+      "year": 2012,
+      "total": 120
+    },
+    {
+      "journal": "JCSS",
+      "year": 2011,
+      "total": 80
+    },
+    {
+      "journal": "JCSS",
+      "year": 2010,
+      "total": 63
+    },
+    {
+      "journal": "JCSS",
+      "year": 2009,
+      "total": 32
+    },
+    {
+      "journal": "JCSS",
+      "year": 2008,
+      "total": 88
+    },
+    {
+      "journal": "JCSS",
+      "year": 2007,
+      "total": 72
+    },
+    {
+      "journal": "JCSS",
+      "year": 2006,
+      "total": 70
+    },
+    {
+      "journal": "JCSS",
+      "year": 2005,
+      "total": 58
+    },
+    {
+      "journal": "JACM",
+      "year": 2025,
+      "total": 43
+    },
+    {
+      "journal": "JACM",
+      "year": 2024,
+      "total": 30
+    },
+    {
+      "journal": "JACM",
+      "year": 2023,
+      "total": 42
+    },
+    {
+      "journal": "JACM",
+      "year": 2022,
+      "total": 46
+    },
+    {
+      "journal": "JACM",
+      "year": 2021,
+      "total": 49
+    },
+    {
+      "journal": "JACM",
+      "year": 2020,
+      "total": 38
+    },
+    {
+      "journal": "JACM",
+      "year": 2019,
+      "total": 45
+    },
+    {
+      "journal": "JACM",
+      "year": 2018,
+      "total": 48
+    },
+    {
+      "journal": "JACM",
+      "year": 2017,
+      "total": 48
+    },
+    {
+      "journal": "JACM",
+      "year": 2016,
+      "total": 49
+    },
+    {
+      "journal": "JACM",
+      "year": 2015,
+      "total": 49
+    },
+    {
+      "journal": "JACM",
+      "year": 2014,
+      "total": 40
+    },
+    {
+      "journal": "JACM",
+      "year": 2013,
+      "total": 44
+    },
+    {
+      "journal": "JACM",
+      "year": 2012,
+      "total": 31
+    },
+    {
+      "journal": "JACM",
+      "year": 2011,
+      "total": 23
+    },
+    {
+      "journal": "JACM",
+      "year": 2010,
+      "total": 34
+    },
+    {
+      "journal": "JACM",
+      "year": 2009,
+      "total": 37
+    },
+    {
+      "journal": "JACM",
+      "year": 2008,
+      "total": 28
+    },
+    {
+      "journal": "JACM",
+      "year": 2007,
+      "total": 32
+    },
+    {
+      "journal": "JACM",
+      "year": 2006,
+      "total": 31
+    },
+    {
+      "journal": "JACM",
+      "year": 2005,
+      "total": 30
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2025,
+      "total": 55
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2024,
+      "total": 32
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2023,
+      "total": 61
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2022,
+      "total": 60
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2021,
+      "total": 65
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2020,
+      "total": 65
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2019,
+      "total": 56
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2018,
+      "total": 81
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2017,
+      "total": 62
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2016,
+      "total": 70
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2015,
+      "total": 57
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2014,
+      "total": 74
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2013,
+      "total": 95
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2012,
+      "total": 72
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2011,
+      "total": 75
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2010,
+      "total": 84
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2009,
+      "total": 97
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2008,
+      "total": 99
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2007,
+      "total": 77
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2006,
+      "total": 94
+    },
+    {
+      "journal": "SICOMP",
+      "year": 2005,
+      "total": 75
+    }
+  ],
+  "records": [
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 22
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 6
+    },
+    {
+      "country": "IN",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 6
+    },
+    {
+      "country": "CA",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 5
+    },
+    {
+      "country": "FR",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 5
+    },
+    {
+      "country": "JP",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 5
+    },
+    {
+      "country": "GB",
+      "journal": "TALG",
+      "year": 2025,
+      "count": 5
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2024,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2024,
+      "count": 0
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2024,
+      "count": 15
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2024,
+      "count": 10
+    },
+    {
+      "country": "GB",
+      "journal": "TALG",
+      "year": 2024,
+      "count": 8
+    },
+    {
+      "country": "FR",
+      "journal": "TALG",
+      "year": 2024,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2023,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2023,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2023,
+      "count": 15
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2023,
+      "count": 8
+    },
+    {
+      "country": "FR",
+      "journal": "TALG",
+      "year": 2023,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2022,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2022,
+      "count": 9
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2022,
+      "count": 20
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2022,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2021,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2021,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2021,
+      "count": 20
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2021,
+      "count": 9
+    },
+    {
+      "country": "GB",
+      "journal": "TALG",
+      "year": 2021,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2020,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2020,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2020,
+      "count": 30
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2020,
+      "count": 14
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2020,
+      "count": 13
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2019,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2019,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2019,
+      "count": 18
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2019,
+      "count": 12
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2019,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2018,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2018,
+      "count": 7
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2018,
+      "count": 19
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2018,
+      "count": 12
+    },
+    {
+      "country": "NO",
+      "journal": "TALG",
+      "year": 2018,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2017,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2017,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2017,
+      "count": 19
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2017,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2016,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2016,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2016,
+      "count": 43
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2016,
+      "count": 17
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2016,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2015,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2015,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2015,
+      "count": 7
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2015,
+      "count": 6
+    },
+    {
+      "country": "FR",
+      "journal": "TALG",
+      "year": 2015,
+      "count": 3
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2014,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2014,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2014,
+      "count": 14
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2014,
+      "count": 8
+    },
+    {
+      "country": "FR",
+      "journal": "TALG",
+      "year": 2014,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2013,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2013,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2013,
+      "count": 8
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2013,
+      "count": 6
+    },
+    {
+      "country": "CH",
+      "journal": "TALG",
+      "year": 2013,
+      "count": 3
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2012,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2012,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2012,
+      "count": 25
+    },
+    {
+      "country": "CA",
+      "journal": "TALG",
+      "year": 2012,
+      "count": 10
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2012,
+      "count": 10
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2012,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2011,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2011,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2011,
+      "count": 21
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2011,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2010,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2010,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2010,
+      "count": 29
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2010,
+      "count": 16
+    },
+    {
+      "country": "CA",
+      "journal": "TALG",
+      "year": 2010,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2009,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2009,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2009,
+      "count": 32
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2009,
+      "count": 15
+    },
+    {
+      "country": "CA",
+      "journal": "TALG",
+      "year": 2009,
+      "count": 5
+    },
+    {
+      "country": "FR",
+      "journal": "TALG",
+      "year": 2009,
+      "count": 5
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2008,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2008,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2008,
+      "count": 35
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2008,
+      "count": 17
+    },
+    {
+      "country": "CA",
+      "journal": "TALG",
+      "year": 2008,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2007,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2007,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2007,
+      "count": 36
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2007,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2006,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2006,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2006,
+      "count": 15
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2006,
+      "count": 11
+    },
+    {
+      "country": "DE",
+      "journal": "TALG",
+      "year": 2006,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 12
+    },
+    {
+      "country": "IL",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 3
+    },
+    {
+      "country": "CA",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 2
+    },
+    {
+      "country": "AT",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 2
+    },
+    {
+      "country": "DK",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 2
+    },
+    {
+      "country": "SE",
+      "journal": "TALG",
+      "year": 2005,
+      "count": 2
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2025,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2025,
+      "count": 0
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2025,
+      "count": 19
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2025,
+      "count": 12
+    },
+    {
+      "country": "GB",
+      "journal": "Algorithmica",
+      "year": 2025,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2024,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2024,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2024,
+      "count": 30
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2024,
+      "count": 15
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2024,
+      "count": 13
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2023,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2023,
+      "count": 8
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2023,
+      "count": 26
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2023,
+      "count": 19
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2023,
+      "count": 18
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2022,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2022,
+      "count": 10
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2022,
+      "count": 40
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2022,
+      "count": 30
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2022,
+      "count": 25
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2021,
+      "count": 4
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2021,
+      "count": 6
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2021,
+      "count": 25
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2021,
+      "count": 22
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2021,
+      "count": 18
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2020,
+      "count": 5
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2020,
+      "count": 11
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2020,
+      "count": 35
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2020,
+      "count": 32
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2020,
+      "count": 27
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2019,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2019,
+      "count": 13
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2019,
+      "count": 43
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2019,
+      "count": 41
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2019,
+      "count": 34
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2018,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2018,
+      "count": 11
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2018,
+      "count": 42
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2018,
+      "count": 35
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2018,
+      "count": 23
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2017,
+      "count": 3
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2017,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2017,
+      "count": 48
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2017,
+      "count": 34
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2017,
+      "count": 28
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2016,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2016,
+      "count": 8
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2016,
+      "count": 45
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2016,
+      "count": 26
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2016,
+      "count": 22
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2015,
+      "count": 8
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2015,
+      "count": 11
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2015,
+      "count": 42
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2015,
+      "count": 22
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2015,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2014,
+      "count": 6
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2014,
+      "count": 44
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2014,
+      "count": 26
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2014,
+      "count": 18
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2013,
+      "count": 6
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2013,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2013,
+      "count": 37
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2013,
+      "count": 17
+    },
+    {
+      "country": "IL",
+      "journal": "Algorithmica",
+      "year": 2013,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2012,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2012,
+      "count": 7
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2012,
+      "count": 42
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2012,
+      "count": 30
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2012,
+      "count": 22
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2012,
+      "count": 22
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2011,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2011,
+      "count": 12
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2011,
+      "count": 52
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2011,
+      "count": 32
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2011,
+      "count": 18
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2010,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2010,
+      "count": 10
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2010,
+      "count": 40
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2010,
+      "count": 22
+    },
+    {
+      "country": "IL",
+      "journal": "Algorithmica",
+      "year": 2010,
+      "count": 13
+    },
+    {
+      "country": "JP",
+      "journal": "Algorithmica",
+      "year": 2010,
+      "count": 13
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2009,
+      "count": 5
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2009,
+      "count": 9
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2009,
+      "count": 37
+    },
+    {
+      "country": "IL",
+      "journal": "Algorithmica",
+      "year": 2009,
+      "count": 15
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2009,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2008,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2008,
+      "count": 11
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2008,
+      "count": 33
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2008,
+      "count": 14
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2007,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2007,
+      "count": 8
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2007,
+      "count": 33
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2007,
+      "count": 9
+    },
+    {
+      "country": "FR",
+      "journal": "Algorithmica",
+      "year": 2007,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2006,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2006,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2006,
+      "count": 24
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2006,
+      "count": 14
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2006,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "Algorithmica",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "Algorithmica",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "Algorithmica",
+      "year": 2005,
+      "count": 32
+    },
+    {
+      "country": "IL",
+      "journal": "Algorithmica",
+      "year": 2005,
+      "count": 9
+    },
+    {
+      "country": "CA",
+      "journal": "Algorithmica",
+      "year": 2005,
+      "count": 7
+    },
+    {
+      "country": "DE",
+      "journal": "Algorithmica",
+      "year": 2005,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2025,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2025,
+      "count": 26
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2025,
+      "count": 14
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2025,
+      "count": 13
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2024,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2024,
+      "count": 15
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2024,
+      "count": 12
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2024,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2023,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2023,
+      "count": 13
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2023,
+      "count": 17
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2023,
+      "count": 13
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2023,
+      "count": 13
+    },
+    {
+      "country": "JP",
+      "journal": "IANDC",
+      "year": 2023,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2022,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2022,
+      "count": 19
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2022,
+      "count": 36
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2022,
+      "count": 27
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2022,
+      "count": 26
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2021,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2021,
+      "count": 14
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2021,
+      "count": 19
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2021,
+      "count": 15
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2021,
+      "count": 14
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2021,
+      "count": 14
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2020,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2020,
+      "count": 10
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2020,
+      "count": 16
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2020,
+      "count": 13
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2020,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2019,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2019,
+      "count": 4
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2019,
+      "count": 12
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2019,
+      "count": 10
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2019,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2018,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2018,
+      "count": 8
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2018,
+      "count": 24
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2018,
+      "count": 22
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2018,
+      "count": 20
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2017,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2017,
+      "count": 11
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2017,
+      "count": 26
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2017,
+      "count": 25
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2017,
+      "count": 17
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2017,
+      "count": 17
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2016,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2016,
+      "count": 8
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2016,
+      "count": 17
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2016,
+      "count": 12
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2016,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2015,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2015,
+      "count": 5
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2015,
+      "count": 23
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2015,
+      "count": 15
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2015,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2014,
+      "count": 17
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2014,
+      "count": 15
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2014,
+      "count": 13
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2013,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2013,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2013,
+      "count": 20
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2013,
+      "count": 15
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2013,
+      "count": 14
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2012,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2012,
+      "count": 1
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2012,
+      "count": 18
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2012,
+      "count": 16
+    },
+    {
+      "country": "IL",
+      "journal": "IANDC",
+      "year": 2012,
+      "count": 10
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2012,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2011,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2011,
+      "count": 4
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2011,
+      "count": 18
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2011,
+      "count": 17
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2011,
+      "count": 16
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2010,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2010,
+      "count": 2
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2010,
+      "count": 17
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2010,
+      "count": 17
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2010,
+      "count": 12
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2010,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 0
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 15
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 12
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 12
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 8
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2009,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2008,
+      "count": 3
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2008,
+      "count": 3
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2008,
+      "count": 18
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2008,
+      "count": 13
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2008,
+      "count": 10
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2008,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2007,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2007,
+      "count": 2
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2007,
+      "count": 16
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2007,
+      "count": 15
+    },
+    {
+      "country": "IT",
+      "journal": "IANDC",
+      "year": 2007,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2006,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2006,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2006,
+      "count": 13
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2006,
+      "count": 12
+    },
+    {
+      "country": "FR",
+      "journal": "IANDC",
+      "year": 2006,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "IANDC",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "IANDC",
+      "year": 2005,
+      "count": 3
+    },
+    {
+      "country": "DE",
+      "journal": "IANDC",
+      "year": 2005,
+      "count": 20
+    },
+    {
+      "country": "US",
+      "journal": "IANDC",
+      "year": 2005,
+      "count": 17
+    },
+    {
+      "country": "GB",
+      "journal": "IANDC",
+      "year": 2005,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2025,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2025,
+      "count": 4
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2025,
+      "count": 11
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2025,
+      "count": 9
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2025,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2024,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2024,
+      "count": 4
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2024,
+      "count": 13
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2024,
+      "count": 9
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2024,
+      "count": 7
+    },
+    {
+      "country": "NL",
+      "journal": "JCSS",
+      "year": 2024,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2023,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2023,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2023,
+      "count": 14
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2023,
+      "count": 13
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2023,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2022,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2022,
+      "count": 3
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2022,
+      "count": 11
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2022,
+      "count": 9
+    },
+    {
+      "country": "IL",
+      "journal": "JCSS",
+      "year": 2022,
+      "count": 7
+    },
+    {
+      "country": "IN",
+      "journal": "JCSS",
+      "year": 2022,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2021,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2021,
+      "count": 11
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2021,
+      "count": 22
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2021,
+      "count": 19
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2021,
+      "count": 16
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2020,
+      "count": 3
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2020,
+      "count": 2
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2020,
+      "count": 13
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2020,
+      "count": 12
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2020,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2019,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2019,
+      "count": 4
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2019,
+      "count": 19
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2019,
+      "count": 15
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2019,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2018,
+      "count": 3
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2018,
+      "count": 9
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2018,
+      "count": 16
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2018,
+      "count": 11
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2018,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2017,
+      "count": 4
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2017,
+      "count": 18
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2017,
+      "count": 21
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2017,
+      "count": 16
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2016,
+      "count": 5
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2016,
+      "count": 16
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2016,
+      "count": 14
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2016,
+      "count": 14
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2016,
+      "count": 10
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2016,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2015,
+      "count": 3
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2015,
+      "count": 18
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2015,
+      "count": 21
+    },
+    {
+      "country": "FR",
+      "journal": "JCSS",
+      "year": 2015,
+      "count": 14
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2015,
+      "count": 14
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2014,
+      "count": 17
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2014,
+      "count": 18
+    },
+    {
+      "country": "AU",
+      "journal": "JCSS",
+      "year": 2014,
+      "count": 17
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2014,
+      "count": 14
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2013,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2013,
+      "count": 25
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2013,
+      "count": 24
+    },
+    {
+      "country": "AU",
+      "journal": "JCSS",
+      "year": 2013,
+      "count": 13
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 13
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 25
+    },
+    {
+      "country": "AU",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 13
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 13
+    },
+    {
+      "country": "IL",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 13
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2012,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2011,
+      "count": 4
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2011,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2011,
+      "count": 21
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2011,
+      "count": 18
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2011,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2010,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2010,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2010,
+      "count": 16
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2010,
+      "count": 13
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2010,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2009,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2009,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2009,
+      "count": 14
+    },
+    {
+      "country": "IL",
+      "journal": "JCSS",
+      "year": 2009,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2008,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2008,
+      "count": 8
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2008,
+      "count": 39
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2008,
+      "count": 15
+    },
+    {
+      "country": "CA",
+      "journal": "JCSS",
+      "year": 2008,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2007,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2007,
+      "count": 5
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2007,
+      "count": 27
+    },
+    {
+      "country": "CA",
+      "journal": "JCSS",
+      "year": 2007,
+      "count": 10
+    },
+    {
+      "country": "IL",
+      "journal": "JCSS",
+      "year": 2007,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2006,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2006,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2006,
+      "count": 37
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2006,
+      "count": 8
+    },
+    {
+      "country": "GB",
+      "journal": "JCSS",
+      "year": 2006,
+      "count": 7
+    },
+    {
+      "country": "IL",
+      "journal": "JCSS",
+      "year": 2006,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JCSS",
+      "year": 2005,
+      "count": 4
+    },
+    {
+      "country": "CN",
+      "journal": "JCSS",
+      "year": 2005,
+      "count": 6
+    },
+    {
+      "country": "US",
+      "journal": "JCSS",
+      "year": 2005,
+      "count": 24
+    },
+    {
+      "country": "DE",
+      "journal": "JCSS",
+      "year": 2005,
+      "count": 10
+    },
+    {
+      "country": "CA",
+      "journal": "JCSS",
+      "year": 2005,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2025,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2025,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2025,
+      "count": 26
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2025,
+      "count": 11
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2025,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2024,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2024,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2024,
+      "count": 20
+    },
+    {
+      "country": "CA",
+      "journal": "JACM",
+      "year": 2024,
+      "count": 6
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2024,
+      "count": 5
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2023,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2023,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2023,
+      "count": 19
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2023,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2022,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2022,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2022,
+      "count": 27
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2022,
+      "count": 12
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2022,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2021,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2021,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2021,
+      "count": 21
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2021,
+      "count": 12
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2021,
+      "count": 12
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2021,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2020,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2020,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2020,
+      "count": 16
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2020,
+      "count": 6
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2020,
+      "count": 6
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2020,
+      "count": 4
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2019,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2019,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2019,
+      "count": 22
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2019,
+      "count": 11
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2019,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2018,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2018,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2018,
+      "count": 22
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2018,
+      "count": 9
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2018,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 22
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 8
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 5
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 5
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2017,
+      "count": 5
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2016,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2016,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2016,
+      "count": 24
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2016,
+      "count": 11
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2016,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2015,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2015,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2015,
+      "count": 33
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2015,
+      "count": 12
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2015,
+      "count": 4
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2015,
+      "count": 4
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2014,
+      "count": 19
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2014,
+      "count": 7
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2014,
+      "count": 7
+    },
+    {
+      "country": "CH",
+      "journal": "JACM",
+      "year": 2014,
+      "count": 5
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2013,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2013,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2013,
+      "count": 22
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2013,
+      "count": 9
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2013,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 16
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 8
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 4
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 4
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2012,
+      "count": 4
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2011,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2011,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2011,
+      "count": 15
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2011,
+      "count": 5
+    },
+    {
+      "country": "CA",
+      "journal": "JACM",
+      "year": 2011,
+      "count": 3
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2011,
+      "count": 3
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2010,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2010,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2010,
+      "count": 17
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2010,
+      "count": 5
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2010,
+      "count": 4
+    },
+    {
+      "country": "CH",
+      "journal": "JACM",
+      "year": 2010,
+      "count": 4
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2009,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2009,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2009,
+      "count": 25
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2009,
+      "count": 6
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2009,
+      "count": 5
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2008,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2008,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2008,
+      "count": 16
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2008,
+      "count": 6
+    },
+    {
+      "country": "GB",
+      "journal": "JACM",
+      "year": 2008,
+      "count": 4
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 19
+    },
+    {
+      "country": "CA",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 4
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 4
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 3
+    },
+    {
+      "country": "NL",
+      "journal": "JACM",
+      "year": 2007,
+      "count": 3
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2006,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2006,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2006,
+      "count": 20
+    },
+    {
+      "country": "CA",
+      "journal": "JACM",
+      "year": 2006,
+      "count": 7
+    },
+    {
+      "country": "DE",
+      "journal": "JACM",
+      "year": 2006,
+      "count": 6
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2006,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "JACM",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "JACM",
+      "year": 2005,
+      "count": 0
+    },
+    {
+      "country": "US",
+      "journal": "JACM",
+      "year": 2005,
+      "count": 20
+    },
+    {
+      "country": "IL",
+      "journal": "JACM",
+      "year": 2005,
+      "count": 5
+    },
+    {
+      "country": "IT",
+      "journal": "JACM",
+      "year": 2005,
+      "count": 5
+    },
+    {
+      "country": "FR",
+      "journal": "JACM",
+      "year": 2005,
+      "count": 3
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2025,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2025,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2025,
+      "count": 30
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2025,
+      "count": 11
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2025,
+      "count": 11
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2025,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2024,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2024,
+      "count": 5
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2024,
+      "count": 20
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2024,
+      "count": 9
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2024,
+      "count": 6
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2024,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2023,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2023,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2023,
+      "count": 30
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2023,
+      "count": 9
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2023,
+      "count": 9
+    },
+    {
+      "country": "CA",
+      "journal": "SICOMP",
+      "year": 2023,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2022,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2022,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2022,
+      "count": 31
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2022,
+      "count": 9
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2022,
+      "count": 8
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2022,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2021,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2021,
+      "count": 7
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2021,
+      "count": 34
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2021,
+      "count": 20
+    },
+    {
+      "country": "CA",
+      "journal": "SICOMP",
+      "year": 2021,
+      "count": 8
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2020,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2020,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2020,
+      "count": 51
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2020,
+      "count": 12
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2020,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2019,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2019,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2019,
+      "count": 29
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2019,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2018,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2018,
+      "count": 5
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2018,
+      "count": 51
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2018,
+      "count": 14
+    },
+    {
+      "country": "CA",
+      "journal": "SICOMP",
+      "year": 2018,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2017,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2017,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2017,
+      "count": 41
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2017,
+      "count": 13
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2017,
+      "count": 6
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2016,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2016,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2016,
+      "count": 40
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2016,
+      "count": 11
+    },
+    {
+      "country": "IN",
+      "journal": "SICOMP",
+      "year": 2016,
+      "count": 7
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2015,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2015,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2015,
+      "count": 32
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2015,
+      "count": 17
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2014,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2014,
+      "count": 43
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2014,
+      "count": 16
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2014,
+      "count": 10
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2013,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2013,
+      "count": 8
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2013,
+      "count": 59
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2013,
+      "count": 15
+    },
+    {
+      "country": "GB",
+      "journal": "SICOMP",
+      "year": 2013,
+      "count": 11
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2012,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2012,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2012,
+      "count": 45
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2012,
+      "count": 21
+    },
+    {
+      "country": "CA",
+      "journal": "SICOMP",
+      "year": 2012,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2011,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2011,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2011,
+      "count": 52
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2011,
+      "count": 27
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2011,
+      "count": 9
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2010,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2010,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2010,
+      "count": 49
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2009,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2009,
+      "count": 5
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2009,
+      "count": 60
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2009,
+      "count": 23
+    },
+    {
+      "country": "CA",
+      "journal": "SICOMP",
+      "year": 2009,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2008,
+      "count": 0
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2008,
+      "count": 4
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2008,
+      "count": 58
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2008,
+      "count": 25
+    },
+    {
+      "country": "CA",
+      "journal": "SICOMP",
+      "year": 2008,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2007,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2007,
+      "count": 5
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2007,
+      "count": 52
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2007,
+      "count": 15
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2007,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2006,
+      "count": 1
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2006,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2006,
+      "count": 66
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2006,
+      "count": 26
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2006,
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "journal": "SICOMP",
+      "year": 2005,
+      "count": 2
+    },
+    {
+      "country": "CN",
+      "journal": "SICOMP",
+      "year": 2005,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "journal": "SICOMP",
+      "year": 2005,
+      "count": 45
+    },
+    {
+      "country": "IL",
+      "journal": "SICOMP",
+      "year": 2005,
+      "count": 19
+    },
+    {
+      "country": "DE",
+      "journal": "SICOMP",
+      "year": 2005,
+      "count": 17
+    }
+  ],
+  "years": [
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}
